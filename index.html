@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Memory Café – Личен подарок со спомен | Клучалки, постери и QR подароци</title>
+<meta name="description" content="Memory Café претвора вашите спомени во лични подароци: клучалки со фотографија, постери со посебен датум и подароци со QR-код што пушта видео или аудио порака.">
+<meta name="keywords" content="личен подарок, подарок со фотографија, клучалка со фотографија, постер со датум, QR подарок, подарок со спомен">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F5F1;--surface:#fff;--ink:#1E2A26;--muted:#55655F;--brand:#1F6F5F;--on-brand:#fff;--accent:#E9A23B;--line:#D9E1DB;
+--serif:'Lora',Georgia,serif;--sans:'Manrope',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141B18;--surface:#1C2622;--ink:#EAF0EC;--muted:#9FB0A8;--brand:#4DB8A0;--on-brand:#0F1714;--accent:#F0B65A;--line:#2B3833;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141B18;--surface:#1C2622;--ink:#EAF0EC;--muted:#9FB0A8;--brand:#4DB8A0;--on-brand:#0F1714;--accent:#F0B65A;--line:#2B3833;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+img,svg{max-width:100%}
+a{color:var(--brand)}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,6vw,3.6rem)}h2{font-size:clamp(1.6rem,4vw,2.3rem)}h3{font-size:1.2rem}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--surface);border-bottom:1px solid var(--line);z-index:11}
+header .wrap{display:flex;align-items:center;gap:16px;height:56px}
+.logo{font:600 1.15rem var(--serif);color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem;padding:10px 10px;white-space:nowrap}
+.btn{display:inline-block;background:var(--brand);color:var(--on-brand);font:800 1rem var(--sans);padding:14px 24px;border-radius:999px;text-decoration:none;border:2px solid var(--brand);cursor:pointer;min-height:48px}
+.btn.alt{background:transparent;color:var(--brand)}
+.btn.gold{background:var(--accent);border-color:var(--accent);color:#2a1d05}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+.hero p.lead{font-size:1.2rem;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.stack{position:relative;height:340px;max-width:420px;width:100%;margin:0 auto}
+.pol{position:absolute;background:#fff;color:#222;padding:12px 12px 14px;border-radius:4px;box-shadow:0 6px 18px rgba(0,0,0,.18);width:190px;font:500 .85rem var(--serif);font-style:italic}
+.pol i{display:block;height:130px;border-radius:2px;margin-bottom:8px}
+.p1{left:0;top:10px;transform:rotate(-6deg)}.p1 i{background:linear-gradient(135deg,#9bd1c3,#1F6F5F)}
+.p2{right:0;top:0;transform:rotate(5deg)}.p2 i{background:linear-gradient(135deg,#f6d28f,#E9A23B)}
+.p3{left:50%;bottom:0;transform:translateX(-50%) rotate(-1deg);width:210px;text-align:center}
+.p3 canvas,.p3 img{display:block;margin:0 auto 8px}
+.grid{display:grid;gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card .ph{height:150px;border-radius:10px;margin-bottom:16px;display:grid;place-items:center;font:600 1.1rem var(--serif);color:#fff;text-align:center;padding:12px}
+.price{font:800 1.4rem var(--sans);color:var(--brand);margin:8px 0 16px}
+.band{background:var(--surface);border-block:1px solid var(--line)}
+.vals{display:grid;gap:16px;margin-top:24px}
+.vals div{border-left:4px solid var(--accent);padding-left:14px}
+.promo{border:2px dashed var(--accent);border-radius:16px;padding:24px;display:grid;gap:24px;align-items:center;background:var(--surface)}
+.code{font:800 2rem var(--sans);letter-spacing:.12em;color:var(--brand)}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tile{aspect-ratio:1;border-radius:12px;display:flex;align-items:flex-end;padding:12px;color:#fff;font:600 .95rem var(--serif);font-style:italic}
+form{display:grid;gap:14px;max-width:560px}
+label{font-weight:600;font-size:.92rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);width:100%}
+.note{color:var(--muted);font-size:.88rem}
+.ok{color:var(--brand);font-weight:700}
+footer{background:var(--surface);border-top:1px solid var(--line);padding:40px 0}
+footer .wrap{display:grid;gap:20px}
+footer a{margin-right:14px}
+@media(min-width:760px){
+.hero .wrap{grid-template-columns:1.1fr .9fr}
+.cols3{grid-template-columns:repeat(3,1fr)}.cols2{grid-template-columns:1fr 1fr}.vals{grid-template-columns:repeat(3,1fr)}
+.promo{grid-template-columns:1fr auto}.tiles{grid-template-columns:repeat(3,1fr)}footer .wrap{grid-template-columns:1fr 1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#home">☕ Memory Café</a>
+<nav aria-label="Главна навигација">
+<a href="#home">Дома</a><a href="#about">За нас</a><a href="#products">Производи</a><a href="#gallery">Галерија</a><a href="#promo">Промо-код</a><a href="#blog">Блог</a><a href="#contact">Контакт</a>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div>
+<h1>Спомените што ги носите во срцето, сега во рака.</h1>
+<p class="lead">Memory Café ги претвора вашите моменти со најблиските во лични подароци: клучалки со фотографија, постери со посебен датум и подароци со QR-код што пушта видео или аудио порака.</p>
+<p class="note">За момци, девојки, деца и пријатели што сакаат да подарат нешто што навистина значи.</p>
+<div class="row">
+<a class="btn" href="#order">Нарачај подарок</a>
+<a class="btn alt" href="#products">Погледни ги производите</a>
+</div>
+</div>
+<div class="stack" aria-hidden="true">
+<div class="pol p1"><i></i>12.06.2019 – првото кафе заедно</div>
+<div class="pol p2"><i></i>Лето на Охрид</div>
+<div class="pol p3"><div id="qr-hero"></div>Скенирај и слушни ја пораката</div>
+</div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap">
+<h2>За нас – Memory Café</h2>
+<h3>Нашата приказна</h3>
+<p>Сè почна со едно кафе и една фотографија закачена на фрижидер. Забележавме дека најубавите моменти со најблиските остануваат заклучени во телефонот, меѓу илјадници слики што никој повторно не ги отвора. Затоа родивме идеја: спомените да добијат форма што можете да ја допрете, да ја носите со себе и да ја подарите.</p>
+<p>Од првото кафе со баба, преку патувањето со најдобриот другар, до гласот на тато што вели „браво“, секој момент заслужува подарок. Секоја нарачка започнува со разговор: ни кажувате за кого е подарокот и што сакате да се чува, а ние го претвораме во производ. Во нашата мала работилница секоја клучалка, постер и QR-подарок се прави внимателно, со вашата приказна во центарот.</p>
+<p>Не продаваме предмети. Продаваме чувство: кога некој ќе го отвори подарокот и ќе се насмее затоа што се сети.</p>
+<div class="vals">
+<div><h3>Мисија</h3><p>Да ги претвориме личните спомени во предмети што се допираат, се чуваат и се подаруваат.</p></div>
+<div><h3>Визија</h3><p>Првиот избор во регионот кога некому сакате да подарите „нешто вистинско“.</p></div>
+<div><h3>Вредности</h3><p>Искреност, внимание кон детали, приватност на вашите фотографии и пораки.</p></div>
+</div>
+</div></section>
+
+<section id="products"><div class="wrap">
+<h2>Производи</h2>
+<p>Сите производи се достапни за онлајн нарачка. Ни испраќате фотографија или порака, а ние го подготвуваме подарокот и го испраќаме до вас.</p>
+<div class="grid cols3">
+<article class="card"><div class="ph" style="background:linear-gradient(135deg,#1F6F5F,#4DB8A0)">Клучалка со фотографија</div>
+<h3>Клучалка „Секој ден со тебе“</h3>
+<p>Вашата омилена фотографија во издржлива клучалка. Секој пат кога ќе го земете клучот, ќе се сетите на тој миг.</p>
+<div class="price">490 ден.</div><a class="btn" href="#order" data-p="Клучалка со фотографија">Нарачај</a></article>
+<article class="card"><div class="ph" style="background:linear-gradient(135deg,#B8741A,#E9A23B)">Постер со посебен датум</div>
+<h3>Постер „Денот кога…“</h3>
+<p>Датумот на првата средба, венчавката или раѓањето, со вашата фотографија и приказна. Подарок за ѕид што раскажува.</p>
+<div class="price">990 ден.</div><a class="btn" href="#order" data-p="Постер со посебен датум">Нарачај</a></article>
+<article class="card"><div class="ph" style="background:linear-gradient(135deg,#2E4A7D,#6E8FD1)">Подарок со QR порака</div>
+<h3>Кутија „Скенирај и слушни“</h3>
+<p>Подарок со QR-код што отвора ваше видео или аудио порака. Најпрвин го добива подарокот, потоа гласот што го милува срцето.</p>
+<div class="price">1.290 ден.</div><a class="btn" href="#order" data-p="Подарок со QR порака">Нарачај</a></article>
+</div>
+</div></section>
+
+<section class="band" id="gallery"><div class="wrap">
+<h2>Галерија</h2>
+<p>Моменти што веќе добиле форма. (Заменете ги блоковите со вистински фотографии од вашите производи.)</p>
+<div class="tiles">
+<div class="tile" style="background:linear-gradient(160deg,#1F6F5F,#0f3a31)">Скопје, 2024</div>
+<div class="tile" style="background:linear-gradient(160deg,#E9A23B,#a86a0d)">Годишнина</div>
+<div class="tile" style="background:linear-gradient(160deg,#6E8FD1,#2E4A7D)">Гласот на тато</div>
+<div class="tile" style="background:linear-gradient(160deg,#c46a5a,#7e3326)">Роденден</div>
+<div class="tile" style="background:linear-gradient(160deg,#7fb28a,#2f5f3a)">Охрид, лето</div>
+<div class="tile" style="background:linear-gradient(160deg,#9a7fc4,#4a3470)">Најдобри пријатели</div>
+</div>
+</div></section>
+
+<section id="promo"><div class="wrap">
+<h2>Промо-код: добиј 15% попуст</h2>
+<div class="promo">
+<div>
+<div class="code">MEMORY15</div>
+<p><strong>Што добиваш:</strong> 15% попуст на првата нарачка.<br>
+<strong>До кога важи:</strong> 31.01.2027.<br>
+<strong>Каде се користи:</strong> во формата за нарачка подолу, во полето „Промо-код“.<br>
+<strong>Како се користи:</strong> внеси го кодот при нарачка и попустот се пресметува при потврдата.</p>
+<div class="row"><a class="btn gold" href="#order">Искористи 15% попуст</a>
+<a class="btn alt" href="https://forms.gle/REPLACE_WITH_YOUR_FORM" target="_blank" rel="noopener">Пополни ја анкетата</a></div>
+</div>
+<div style="text-align:center"><div id="qr-promo" style="display:inline-block;background:#fff;padding:10px;border-radius:8px"></div><p class="note" style="margin:8px auto 0">Скенирај го кодот со телефон</p></div>
+</div>
+</div></section>
+
+<section class="band" id="blog"><div class="wrap">
+<h2>Блог</h2>
+<article>
+<h3>5 начини да изберете личен подарок со спомен</h3>
+<p>Најдобриот <strong>личен подарок</strong> не е најскапиот, туку оној што покажува дека сте слушале и се сеќавате. Еве како да го изберете.</p>
+<p><strong>1. Почнете од моментот, не од предметот.</strong> Прашајте се кој заеднички миг најмногу значи за вас двајцата.</p>
+<p><strong>2. Изберете една добра фотографија.</strong> Една остра, природна слика вреди повеќе од колаж од десет.</p>
+<p><strong>3. Додадете датум или збор.</strong> Мал детаљ, како датум на средбата, прави предметот само ваш.</p>
+<p><strong>4. Користете го гласот.</strong> Аудио порака преку QR-код е подарок кој се чува со години.</p>
+<p><strong>5. Спакувајте го со намера.</strong> Рачно напишана порака го заокружува доживувањето.</p>
+<p>Сакате <strong>подарок со фотографија</strong> или <strong>QR подарок</strong>? <a href="#products">Погледнете ги производите</a> или <a href="#contact">контактирајте нè</a>.</p>
+</article>
+</div></section>
+
+<section id="order"><div class="wrap">
+<h2>Нарачај или контактирај нè</h2>
+<div class="grid cols2">
+<form id="f" aria-label="Форма за нарачка">
+<label>Име и презиме<input name="n" required autocomplete="name"></label>
+<label>Е-пошта или телефон<input name="c" required autocomplete="email"></label>
+<label>Производ<select name="p" id="prod"><option>Клучалка со фотографија</option><option>Постер со посебен датум</option><option>Подарок со QR порака</option></select></label>
+<label>За кого е подарокот и кој спомен да го чуваме?<textarea name="m" rows="4"></textarea></label>
+<label>Промо-код (незадолжително)<input name="k" placeholder="MEMORY15"></label>
+<button class="btn" type="submit">Испрати нарачка</button>
+<p class="note" id="msg" role="status">Со испраќање се отвора вашата е-пошта со подготвена нарачка. Фотографиите ги праќате како прилог.</p>
+</form>
+<div>
+<h3>Најдете нè</h3>
+<p>Е-пошта: <a href="mailto:hello@memorycafe.mk">hello@memorycafe.mk</a><br>Работно време: пон–саб, 10:00–18:00<br>Локација: Куманово (по договор)</p>
+<h3>Следете нè</h3>
+<div class="row"><a class="btn alt" href="https://www.instagram.com/memorycafe.mk" target="_blank" rel="noopener">Посети нè на Instagram</a>
+<a class="btn alt" href="https://www.tiktok.com/@memorycafe.mk" target="_blank" rel="noopener">TikTok</a></div>
+<h3 style="margin-top:28px">Новитети и понуди</h3>
+<form id="nl"><label>Сакаш да ги добиваш нашите новитети?<input type="email" required placeholder="твојата@пошта.мк"></label><button class="btn gold" type="submit">Пријави се</button><p class="note ok" id="nlm" role="status"></p></form>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div><strong>© 2026 Memory Café.</strong> Сите права се задржани.</div>
+<div><strong>Брзи линкови</strong><br><a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a><a href="#blog">Blog</a><a href="#contact">Contact</a></div>
+<div><strong>Социјални мрежи</strong><br><a href="https://www.instagram.com/memorycafe.mk" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@memorycafe.mk" target="_blank" rel="noopener">TikTok</a><br><a class="btn gold" style="margin-top:12px" href="#order">Контактирај нè</a></div>
+</div></footer>
+<span id="contact"></span>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+(function(){
+try{
+var base=location.href.split('#')[0];
+new QRCode(document.getElementById('qr-hero'),{text:base+'#promo',width:110,height:110});
+new QRCode(document.getElementById('qr-promo'),{text:base+'#promo',width:150,height:150});
+}catch(e){}
+document.querySelectorAll('[data-p]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('prod').value=a.dataset.p})});
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();var d=new FormData(e.target);
+var b='Име: '+d.get('n')+'\nКонтакт: '+d.get('c')+'\nПроизвод: '+d.get('p')+'\nСпомен: '+d.get('m')+'\nПромо-код: '+(d.get('k')||'-');
+location.href='mailto:hello@memorycafe.mk?subject='+encodeURIComponent('Нова нарачка – Memory Café')+'&body='+encodeURIComponent(b);
+});
+document.getElementById('nl').addEventListener('submit',function(e){e.preventDefault();document.getElementById('nlm').textContent='Благодариме! Ќе ве известиме за новитетите.';e.target.reset()});
+})();
+</script>
+</body>
+</html>
